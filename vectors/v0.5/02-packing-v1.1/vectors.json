@@ -73,10 +73,36 @@
       ]
     },
     {
+      "entries": [
+        {
+          "path": "a/b",
+          "size": 16385,
+          "hash": "blake3:8384cdc7ca19f0f961b2356f342e94ee0a8e0b06d36a25c2e57c084c7acf6298",
+          "sha256": "39061532d423f2d385027b9d40fc07e2bedf7bf3151e8f8bdd5ff005cd5136d1",
+          "btmh_pieces_root": "5d7e3b4a9671335a93efe56675ef83c9c3ff053ee0bf575edda7b7af8f7d39b1"
+        },
+        {
+          "path": "a.txt",
+          "size": 5,
+          "hash": "blake3:ea8f163db38682925e4491c5e58d4bb3506ef8c14eb78a86e908c5624a67200f",
+          "sha256": "2cf24dba5fb0a30e26e83b2ac5b9e29e1b161e5c1fa7425e73043362938b9824",
+          "btmh_pieces_root": "2cf24dba5fb0a30e26e83b2ac5b9e29e1b161e5c1fa7425e73043362938b9824"
+        }
+      ],
       "expected_btih": "74315edc8eadb7c1473b4d10134190175f932a36",
       "expected_btmh": "d0ec013e7d72f63c5e181f81e1d0defffdb2a0343fb1d72621c678af412d0815",
-      "name": "openface_v0_4_3_syndication_reference_hashes",
-      "root_name": "unsloth--Qwen4-35B-A3B-GGUF@3ef64303abd0"
+      "expected_oap_blake3_id": "oap:tree:blake3:05ada3e434d7da475d3c8455b24d651e5cf58a325da47a40e3d944c7e5abd8bc",
+      "expected_oap_sha256_id": "oap:tree:sha256:af27def061b9446adbaf37af63fd72649c1fa5d07f0281c66899efd315445f6b",
+      "info_dict_byte_length": 477,
+      "name": "canonical_v1_1_477_byte_openface_nostrface_conformance",
+      "pad_last_file": true,
+      "pad_style": "indexed",
+      "piece_length": 262144,
+      "root_name": "unsloth--Qwen4-35B-A3B-GGUF@3ef64303abd0",
+      "sorted_paths": [
+        "a/b",
+        "a.txt"
+      ]
     }
   ]
 }
