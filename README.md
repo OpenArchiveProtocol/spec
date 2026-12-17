@@ -26,7 +26,7 @@ This snapshot is for testing and review. The original core and profiles supply i
 
 ## Historical Draft · v0.5
 
-The following overview and registry describe the v0.5 baseline at commit `d78bad6`. For v0.6, apply the changes above.
+The following overview and registry describe the v0.5 baseline at commit `2635a9c`. For v0.6, apply the changes above.
 
 Open Archive Protocol (OAP) separates its timeless cryptographic data model from transport-, chain-, and domain-specific conventions using an `nginx.conf`-style modular include architecture:
 
